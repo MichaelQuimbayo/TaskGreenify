@@ -1,7 +1,8 @@
 from flask import Flask, jsonify, request
 
-app = Flask(__name__)
+from controllers.tasks_controller import tasks_bp
 
+"""
 # Lista fija de tareas en memoria
 tasks = [
     {"id": 1, "title": "Aprender React"},
@@ -30,6 +31,13 @@ def update_task(task_id):
 @app.route("/api/tasks/<int:task_id>", methods=["DELETE"])
 def delete_task(task_id):
     return jsonify({"error": "Not implemented"}), 501
+"""
+
+def create_app():
+    app = Flask(__name__)
+    app.register_blueprint(tasks_bp)
+    return app
 
 if __name__ == "__main__":
+    app = create_app()
     app.run(debug=True)

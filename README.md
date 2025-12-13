@@ -51,7 +51,7 @@ Use Case (Lógica de negocio)
 Repository (Acceso a datos)
    ↓
 Domain (Entidades y contratos)
-
+```
 
 Instalación y ejecución
 

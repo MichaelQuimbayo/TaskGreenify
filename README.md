@@ -92,4 +92,5 @@ npm start
 VIDEO LISTA DE TAREAS
 https://github.com/user-attachments/assets/00d82695-71e7-4f20-a4d1-ebedae77bbe1
 
-![Vídeo sin título ‐ Hecho con Microsoft Clipchamp (2)](https://github.com/user-attachments/assets/a9b18232-dcd7-45a8-921a-32058b9f7ea7)
+![ListTask](https://github.com/user-attachments/assets/5bbd1416-b663-456e-86d1-4be61f2aba22)
+<img width="723" height="493" alt="image" src="https://github.com/user-attachments/assets/e28c1769-6abb-4f3d-adf4-63a94d5961ad" />

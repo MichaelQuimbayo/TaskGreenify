@@ -20,6 +20,7 @@ No usar base de datos (persistencia en memoria)
 
 Estructura del proyecto BACKEND
 
+```text
 backend/                             # Carpeta raíz del backend (API Flask)
 ├─ app.py                            # Punto de entrada de la aplicación. Inicializa Flask y registra los controladores.
 ├─ requirements.txt                  # Lista de dependencias necesarias para ejecutar el proyecto.
@@ -71,4 +72,22 @@ ejemplo:
 
 "proxy": "http://xxx.x.x.x:5000",
 
-Esto es para poder mantener conectado el frontend con el backend
+Esto es para poder mantener conectado el frontend con el backend y NO TENER CONFLICTOS
+
+Frontend – Instalación y ejecución
+Ubicarse en la carpeta /frontend
+
+Antes de comenzar, asegúrate de tener instalado:
+
+Node.js (versión recomendada: 18.x o superior)
+
+npm (incluido con Node.js)
+
+Instala las dependencia
+npm install
+
+Ejecuta el proyecto
+npm start
+
+VIDEO LISTA DE TAREAS
+https://github.com/user-attachments/assets/00d82695-71e7-4f20-a4d1-ebedae77bbe1

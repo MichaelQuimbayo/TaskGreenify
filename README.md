@@ -91,3 +91,5 @@ npm start
 
 VIDEO LISTA DE TAREAS
 https://github.com/user-attachments/assets/00d82695-71e7-4f20-a4d1-ebedae77bbe1
+
+![Vídeo sin título ‐ Hecho con Microsoft Clipchamp (2)](https://github.com/user-attachments/assets/a9b18232-dcd7-45a8-921a-32058b9f7ea7)
